@@ -8,7 +8,9 @@ The full editor is about 1,700 lines of Python, with comments. Read the code to 
 
 ![The Python Node Editor with the shopping list graph](images/screenshot.png)
 
-> For a larger editor that keeps the Python code inside the nodes, see [PyFlowCanvas](https://github.com/bhowiebkr/PyFlowCanvas/).
+> For a larger editor that keeps the Python code inside the nodes, see [PyFlowGraph](https://github.com/bhowiebkr/PyFlowGraph).
+>
+> PyFlowGraph has a successor: [Patina](https://github.com/bhowiebkr/Patina), a node graph editor and engine in which each node is Rust code. Patina is at an early stage.
 
 ## Quick start
 
